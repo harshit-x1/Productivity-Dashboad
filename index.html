@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="main">
+        <section class="allElems">
+            <header>
+                <img src="https://wallpapercat.com/w/full/e/8/8/3132914-2880x1800-desktop-hd-mountain-night-wallpaper-image.jpg"
+                    alt="">
+                <div class="time">
+                    <div class="time-1">
+                        <h3>13 Octuber 1996</h3>
+                    </div>
+                    <div class="time-2">
+                        <h4>mon,</h4>
+                        <h3>01:02 PM</h3>
+                    </div>
+                    <div class="time-3">
+                        <h3>Jehanabad,Bihar</h3>
+                    </div>
+                </div>
+                <div class="temp">
+                    <div class="temp-1">
+                        <h2>27°C</h2>
+                    </div>
+                    <div class="temp-2">
+                        <h4 class="hum">
+                            Humidity - 54%
+                        </h4>
+                        <h4 class="prep">
+                                Precipitation - 0%
+                        </h4>
+                        <h4 class="wind">
+                            Wind - 7 km/h
+                        </h4>
+                    </div>
+                </div>
+            </header>
+            <div class="AllFeature">
+                <div class="elem" id="0">
+                    <img src="https://images.unsplash.com/photo-1648461399064-b2d24952aeda?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        alt="">
+                    <h3>Todo List</h3>
+                </div>
+                <div class="elem" id="1">
+                    <img src="https://plus.unsplash.com/premium_photo-1726270587996-fe39bbff29ee?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        alt="">
+                    <h3>Daily Planner</h3>
+                </div>
+                <div class="elem" id="2">
+                    <img src="https://images.unsplash.com/photo-1659959104077-d7f31aa44d92?q=80&w=715&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        alt="">
+                    <h3>Quotes</h3>
+                </div>
+                <div class="elem" id="3">
+                    <img src="https://images.unsplash.com/photo-1644214250706-56e8dbd457ae?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        alt="">
+                    <h3>Pomodoro Timer</h3>
+                </div>
+                <div class="elem" id="4">
+                    <img src="https://plus.unsplash.com/premium_photo-1668051041623-a17703ddcd7c?q=80&w=676&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                        alt="">
+                    <h3>Goals</h3>
+                </div>
+            </div>
+        </section>
+        <section class="fullElem todo-fullpage" id=0>
+            <button><i class="ri-close-circle-line"></i></button>
+            <h2>Todo List</h2>
+            <div class="todo-container">
+                <div class="addtask">
+                    <form>
+                        <input type="text" placeholder="Enter Task" id="inp">
+                        <textarea name="" id="" placeholder="Enter Detail"></textarea>
+                        <input type="submit" id="btn2">
+                    </form>
+                </div>
+                <div class="alltask">
+
+                </div>
+            </div>
+        </section>
+        <section class="fullElem  dailyplanner-fullpage" id="1">
+            <button><i class="ri-close-circle-line"></i></button>
+            <h2>Daily Planner</h2>
+            <div class="main-planner">
+                <div class="plans">
+                    <h5>6:00-7:00</h5>
+                    <input type="text">
+                </div>
+            </div>
+        </section>
+        <section class="fullElem Motivation-fullpage" id="2">
+            <button><i class="ri-close-circle-line"></i></button>
+            <h2>Motivational Quotes</h2>
+            <div class="motivation1">
+                <div class="h1">
+                    <h1>Quotes</h1>
+                </div>
+                <div class="h3">
+                    <h3></h3>
+                </div>
+                <div class="h4">
+                    <h4></h4>
+                </div>
+            </div>
+        </section>
+        <section class="fullElem pomodoro-fullpage" id="3">
+            <div class="pomo-main">
+                <h2>Pomodoro Timer</h2>
+                <button><i class="ri-close-circle-line"></i></button>
+                <div class="pomo1">
+                    <h2>Work Session</h2>
+                    <h3>25:00</h3>
+                    <div class="pomo2">
+                        <div class="pomo-buttons" id="pomo-start">Start</div>
+                        <div class="pomo-buttons" id="pomo-pause">Pause</div>
+                        <div class="pomo-buttons" id="pomo-reset">Reset</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="fullElem Goal-fullpage" id="4">
+            <h2>Goals</h2>
+            <button><i class="ri-close-circle-line"></i></button>
+            <div class="goal1">
+                <div class="goal-one">
+                    <form>
+                        <input type="text" class="texts" placeholder="Add Goals">
+                        <textarea class="" placeholder="Detail"></textarea>
+                        <input type="submit" placeholder="Submit" class="Goal-btn">
+                    </form>
+                </div>
+                <div class="goal-two">
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
