@@ -595,3 +595,407 @@ section.allElems .AllFeature {
 .goal-two .Goals .Goals-2 h5:active {
     scale: 0.97;
 }
+/* ================= RESPONSIVE LAYOUT ================= */
+html {
+    min-height: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100%;
+    overflow-x: hidden;
+    background: var(--sec);
+    font-family: Normal, sans-serif;
+}
+
+.main {
+    min-height: 100vh;
+    height: auto;
+    position: relative;
+}
+
+section.allElems {
+    min-height: 100vh;
+    height: auto;
+    position: relative;
+    padding: clamp(16px, 3vw, 40px);
+    align-content: space-between;
+}
+
+section.allElems header {
+    min-height: 260px;
+    height: clamp(260px, 38vh, 390px);
+    flex-shrink: 0;
+}
+
+section.allElems .AllFeature {
+    width: 100%;
+    height: auto;
+    min-height: 220px;
+    align-items: stretch;
+    gap: clamp(12px, 1.5vw, 21px);
+}
+
+.elem {
+    flex: 1 1 170px;
+    width: auto;
+    min-width: 0;
+    max-width: 240px;
+    height: clamp(190px, 25vw, 270px);
+    cursor: pointer;
+}
+
+.fullElem {
+    min-height: 100vh;
+    height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    inset: 0;
+    z-index: 1000;
+    padding: clamp(18px, 3vw, 30px);
+}
+
+.fullElem > button,
+.pomo-main > button {
+    top: 22px;
+    right: 24px;
+    left: auto;
+    width: 38px;
+    height: 38px;
+    font-size: 25px;
+    z-index: 10;
+}
+
+.todo-fullpage .todo-container {
+    min-height: 0;
+    height: calc(100% - 75px);
+}
+
+.dailyplanner-fullpage .plans {
+    flex: 1 1 320px;
+    min-height: 65px;
+    width: auto;
+}
+
+.Motivation-fullpage .motivation1 {
+    width: min(600px, 90%);
+    margin: clamp(40px, 10vh, 100px) auto 0;
+}
+
+.Goal-fullpage .goal1 {
+    min-height: 0;
+    height: calc(100% - 75px);
+}
+
+@media (max-width: 900px) {
+    section.allElems {
+        gap: 18px;
+    }
+
+    section.allElems header {
+        min-height: 230px;
+    }
+
+    section.allElems header .time,
+    section.allElems header .temp {
+        width: 50%;
+        gap: 18px;
+        padding: 16px;
+    }
+
+    header .time .time-1,
+    header .time .time-2,
+    header .time .time-3 {
+        font-size: 19px;
+    }
+
+    .temp .temp-2 h4 {
+        font-size: 16px;
+    }
+
+    .elem {
+        flex-basis: 190px;
+        max-width: none;
+        height: 230px;
+    }
+
+    .todo-fullpage .todo-container {
+        padding: 12px;
+        gap: 14px;
+    }
+
+    .todo-fullpage .todo-container .addtask {
+        width: 40%;
+    }
+
+    .todo-fullpage .todo-container .alltask {
+        width: 60%;
+    }
+
+    .Goal-fullpage .goal1 .goal-one {
+        width: 40%;
+    }
+
+    .Goal-fullpage .goal1 .goal-two {
+        width: 58%;
+    }
+}
+
+@media (max-width: 600px) {
+    section.allElems {
+        padding: 14px;
+        gap: 16px;
+        align-content: flex-start;
+    }
+
+    section.allElems header {
+        min-height: 290px;
+        height: auto;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    section.allElems header .time,
+    section.allElems header .temp {
+        width: 100%;
+        height: auto;
+        align-items: flex-start;
+        padding: 16px;
+        gap: 10px;
+    }
+
+    section.allElems header .time {
+        justify-content: flex-start;
+    }
+
+    header .time .time-1,
+    header .time .time-2,
+    header .time .time-3 {
+        font-size: 17px;
+    }
+
+    section.allElems header .temp {
+        gap: 8px;
+    }
+
+    header .temp .temp-1 h2 {
+        font-size: 30px;
+    }
+
+    section.allElems header .temp .temp-2 {
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .temp .temp-2 h4 {
+        font-size: 14px;
+    }
+
+    section.allElems .AllFeature {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        align-items: stretch;
+    }
+
+    .elem {
+        width: 100%;
+        max-width: none;
+        height: 180px;
+        flex: initial;
+    }
+
+    .elem h3 {
+        top: auto;
+        bottom: 12px;
+        font-size: 17px;
+    }
+
+    .fullElem {
+        padding: 18px 14px;
+    }
+
+    .fullElem h2 {
+        font-size: 25px;
+        padding-right: 48px;
+    }
+
+    .fullElem > button,
+    .pomo-main > button {
+        top: 14px;
+        right: 14px;
+        width: 34px;
+        height: 34px;
+        font-size: 23px;
+    }
+
+    .todo-fullpage .todo-container {
+        height: auto;
+        min-height: calc(100% - 65px);
+        margin-top: 18px;
+        padding: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+        overflow: visible;
+    }
+
+    .todo-fullpage .todo-container .addtask,
+    .todo-fullpage .todo-container .alltask {
+        width: 100%;
+    }
+
+    .todo-fullpage .todo-container .addtask {
+        min-height: 230px;
+    }
+
+    .todo-fullpage .todo-container .addtask form {
+        padding: 14px;
+    }
+
+    .todo-fullpage .todo-container .addtask form #inp {
+        font-size: 16px;
+    }
+
+    .todo-fullpage .todo-container .addtask form textarea {
+        height: 100px;
+        font-size: 16px;
+    }
+
+    .todo-fullpage .todo-container .alltask {
+        min-height: 180px;
+        max-height: 42vh;
+        padding: 12px;
+    }
+
+    .todo-fullpage .todo-container .alltask .Task {
+        min-height: 80px;
+        height: auto;
+        gap: 8px;
+    }
+
+    .alltask .Task .yoyo {
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .alltask .Task .yoyo h3 {
+        font-size: 16px;
+        overflow-wrap: anywhere;
+    }
+
+    .alltask .Task .yoyo h4 {
+        font-size: 12px;
+    }
+
+    .dailyplanner-fullpage .main-planner {
+        height: calc(100% - 65px);
+        margin-top: 18px;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .dailyplanner-fullpage .plans {
+        flex-basis: 100%;
+        min-height: 58px;
+    }
+
+    .dailyplanner-fullpage .plans input {
+        font-size: 17px;
+        padding: 0 12px;
+    }
+
+    .Motivation-fullpage .motivation1 {
+        width: 100%;
+        margin: 65px auto 0;
+        padding: 16px;
+    }
+
+    .Motivation-fullpage .motivation1 .h3 {
+        font-size: 22px;
+        overflow-wrap: anywhere;
+    }
+
+    .Motivation-fullpage .motivation1 .h4 {
+        font-size: 16px;
+    }
+
+    .pomodoro-fullpage .pomo1 {
+        height: calc(100vh - 100px);
+        min-height: 360px;
+    }
+
+    .pomodoro-fullpage .pomo1 h2 {
+        font-size: 21px;
+    }
+
+    .pomodoro-fullpage .pomo1 h3 {
+        font-size: clamp(64px, 18vw, 90px);
+    }
+
+    .pomodoro-fullpage .pomo1 .pomo2 {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .pomodoro-fullpage .pomo1 .pomo2 .pomo-buttons {
+        font-size: 18px;
+        padding: 9px 12px;
+    }
+
+    .Goal-fullpage .goal1 {
+        height: auto;
+        margin-top: 22px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+    }
+
+    .Goal-fullpage .goal1 .goal-one,
+    .Goal-fullpage .goal1 .goal-two {
+        width: 100%;
+    }
+
+    .Goal-fullpage .goal1 .goal-one {
+        height: auto;
+        padding: 14px;
+    }
+
+    .goal1 .goal-one textarea {
+        height: 110px;
+        font-size: 16px;
+    }
+
+    .goal1 .goal-one .texts {
+        font-size: 16px;
+    }
+
+    .Goal-fullpage .goal1 .goal-two {
+        min-height: 180px;
+        max-height: 42vh;
+        padding: 12px;
+    }
+
+    .Goal-fullpage .goal1 .goal-two .Goals {
+        width: calc(50% - 5px);
+        min-width: 0;
+        min-height: 140px;
+        height: auto;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 360px) {
+    section.allElems .AllFeature {
+        grid-template-columns: 1fr;
+    }
+
+    .elem {
+        height: 190px;
+    }
+
+    .Goal-fullpage .goal1 .goal-two .Goals {
+        width: 100%;
+    }
+}
